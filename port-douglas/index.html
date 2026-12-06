@@ -1,1 +1,309 @@
-PLACEHOLDER
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Port Douglas & Captain Cook Highway — AORA & Dingo Dave Field Notes</title>
+<style>
+  :root {
+    --navy: #001e3c;
+    --orange: #d24628;
+    --soft: #f7f7f5;
+    --text: #1a202c;
+    --muted: #718096;
+  }
+  * { box-sizing: border-box; }
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.55;
+    color: var(--text);
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 32px 24px 60px;
+    background: #fff;
+  }
+  header {
+    text-align: center;
+    margin-bottom: 28px;
+  }
+  .logos {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 28px;
+    margin-bottom: 12px;
+  }
+  .logos img { height: 72px; }
+  .logos a { text-decoration: none; }
+  .rule {
+    height: 3px;
+    background: var(--orange);
+    margin: 8px auto 24px;
+    max-width: 420px;
+  }
+  h1 {
+    font-size: 2.4rem;
+    color: var(--navy);
+    margin: 0 0 4px;
+    letter-spacing: -0.5px;
+  }
+  .subtitle {
+    color: var(--orange);
+    font-style: italic;
+    font-size: 1.25rem;
+    margin: 0 0 6px;
+  }
+  .meta {
+    color: var(--muted);
+    font-size: 0.95rem;
+    margin-bottom: 20px;
+  }
+  .hero {
+    width: 100%;
+    border-radius: 8px;
+    margin: 12px 0 6px;
+  }
+  .caption {
+    text-align: center;
+    font-size: 0.82rem;
+    color: var(--muted);
+    font-style: italic;
+    margin-bottom: 28px;
+  }
+  h2 {
+    color: var(--navy);
+    font-size: 1.65rem;
+    margin: 36px 0 14px;
+    border-bottom: 2px solid var(--orange);
+    padding-bottom: 4px;
+  }
+  h3 {
+    color: var(--orange);
+    font-size: 1.25rem;
+    margin: 22px 0 8px;
+  }
+  p { margin: 0 0 12px; }
+  .stop {
+    display: grid;
+    grid-template-columns: 1fr 180px;
+    gap: 18px;
+    background: var(--soft);
+    border-radius: 10px;
+    padding: 16px 18px;
+    margin-bottom: 16px;
+    align-items: center;
+  }
+  .stop img {
+    width: 100%;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 3px solid var(--orange);
+  }
+  .stop h3 { margin: 0 0 6px; }
+  .stop p { margin: 0 0 6px; font-size: 0.95rem; }
+  .stop .credit { font-size: 0.78rem; color: var(--muted); font-style: italic; }
+  .partners {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    gap: 24px;
+    align-items: start;
+    margin: 16px 0 28px;
+  }
+  .partners img {
+    width: 160px;
+    border-radius: 8px;
+  }
+  .partners a.logo-link { text-decoration: none; }
+  .partner {
+    margin-bottom: 14px;
+  }
+  .partner strong { color: var(--navy); }
+  .partner a { color: var(--orange); text-decoration: none; font-weight: 500; }
+  .partner a:hover { text-decoration: underline; }
+  .photo-block {
+    text-align: center;
+    margin: 18px 0;
+  }
+  .photo-block img {
+    max-width: 100%;
+    border-radius: 8px;
+  }
+  .buttons {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+    margin: 32px 0 20px;
+  }
+  .btn {
+    display: inline-block;
+    background: var(--orange);
+    color: #fff !important;
+    text-decoration: none;
+    font-weight: 600;
+    padding: 12px 36px;
+    border-radius: 999px;
+    font-size: 1.05rem;
+    min-width: 240px;
+    text-align: center;
+    transition: background 0.15s;
+  }
+  .btn:hover { background: #b83a20; }
+  .footer-note {
+    text-align: center;
+    color: var(--muted);
+    font-style: italic;
+    margin-top: 28px;
+    font-size: 0.9rem;
+  }
+  @media (max-width: 680px) {
+    .stop, .partners { grid-template-columns: 1fr; }
+    .stop img { height: 180px; }
+    h1 { font-size: 2rem; }
+  }
+  @media print {
+    body { max-width: none; padding: 0; }
+    .btn { background: var(--orange) !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .stop { break-inside: avoid; }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logos">
+    <a href="https://www.australianoffroadacademy.com.au/" target="_blank">
+      <img src="../aora-logo.png" alt="Australian Offroad Academy">
+    </a>
+    <a href="https://www.australianoffroadacademy.com.au/about-dingo-dave" target="_blank">
+      <img src="../Dingo_Dave_Logo_Transparent.png" alt="Dingo Dave">
+    </a>
+  </div>
+  <div class="rule"></div>
+  <h1>PORT DOUGLAS</h1>
+  <p class="subtitle">& the Captain Cook Highway</p>
+  <p class="meta">Field notes from the AORA & Dingo Dave visit</p>
+</header>
+
+<img class="hero" src="highway2.jpg" alt="Captain Cook Highway">
+<p class="caption">Captain Cook Highway · Photo: Tourism & Events Queensland</p>
+
+<h2>The Drive</h2>
+<p>67 km of sealed highway from Cairns to Port Douglas. Coral Sea on one side, rainforest ranges on the other. Pure driving just over an hour — with stops it’s a proper half-day. Dingo Dave: the light on the water beats the brochures.</p>
+<p>Fuel up in Cairns or Palm Cove. Options thin out after Ellis Beach.</p>
+
+<h2>Stops Along the Way</h2>
+
+<div class="stop">
+  <div>
+    <h3>Palm Cove</h3>
+    <p>Village stop with shady paperbark trees, good coffee and a jetty. We stayed longer than planned. Easy detour and the best lunch option on the way up.</p>
+    <div class="credit">Photo: Tripadvisor</div>
+  </div>
+  <img src="palmcove.jpg" alt="Palm Cove">
+</div>
+
+<div class="stop">
+  <div>
+    <h3>Ellis Beach</h3>
+    <p>Long, open palm-backed beach with a car park right there. Quick walk and a feed at the bar. First real ‘we’re properly north now’ moment.</p>
+    <div class="credit">Photo: Tropical North Queensland</div>
+  </div>
+  <img src="ellis.jpg" alt="Ellis Beach">
+</div>
+
+<div class="stop">
+  <div>
+    <h3>Hartley’s Crocodile Adventures</h3>
+    <p>The big stop. Lagoon cruise and feeding shows are excellent. The crocs are huge and the boardwalks through the wetlands are well done. Allow half a day if you go in.</p>
+    <div class="credit">Photo: Down Under Tours</div>
+  </div>
+  <img src="hartleys.jpg" alt="Hartley's">
+</div>
+
+<div class="stop">
+  <div>
+    <h3>Rex Lookout</h3>
+    <p>Classic pull-off with panoramic views over Wangetti Beach and the Coral Sea. We watched paragliders launch while we took the shots.</p>
+    <div class="credit">Photo: Tripadvisor</div>
+  </div>
+  <img src="rex.jpg" alt="Rex Lookout">
+</div>
+
+<div class="stop">
+  <div>
+    <h3>Mowbray River</h3>
+    <p>Designated lookout just before the Port Douglas turn-off. We spotted salties on the mud banks on a falling tide. Stay well back. Dingo Dave: “Respect the local wildlife.”</p>
+    <div class="credit">Photo: PortDouglasAU</div>
+  </div>
+  <img src="mowbray.jpg" alt="Mowbray River">
+</div>
+
+<h2>Drive Straya Partners</h2>
+<div class="partners">
+  <a class="logo-link" href="https://drivequeensland.com/" target="_blank">
+    <img src="drivestraya_podcast.jpg" alt="Drive Straya">
+  </a>
+  <div>
+    <div class="partner">
+      <strong>Hartley’s Crocodile Adventures</strong> — Featured on the Drive Straya Podcast. Family-owned wildlife sanctuary with lagoon cruise and shows.<br>
+      <a href="https://www.hartleyscrocodileadventures.com.au/" target="_blank">hartleyscrocodileadventures.com.au</a>
+    </div>
+    <div class="partner">
+      <strong>Cairns Adventure Group</strong> — Featured on the Drive Straya Podcast. Rainforest rafting, tubing and jet boating across Tropical North Queensland.<br>
+      <a href="https://www.cairnsadventuregroup.com/" target="_blank">cairnsadventuregroup.com</a>
+    </div>
+    <div class="partner">
+      <strong>NRMA Parks & Resorts</strong> — Palm Cove Holiday Park on the Captain Cook Highway. Listed with Drive Queensland.<br>
+      <a href="https://www.nrmaparksandresorts.com.au/" target="_blank">nrmaparksandresorts.com.au</a>
+    </div>
+  </div>
+</div>
+
+<h2>Port Douglas</h2>
+<p>Compact, walkable base between the reef and the Daintree. Macrossan Street is the heart of it.</p>
+
+<div class="photo-block">
+  <img src="markets.jpg" alt="Sunday Markets">
+  <p class="caption">Sunday Markets under the trees · Photo: Dingo Dave (today)</p>
+</div>
+
+<p><strong>Sunday Markets</strong> — Every Sunday at Anzac Park. Locally made, tropical fruit, and the shade of the big trees.</p>
+
+<h3>Grant Street Kitchen</h3>
+<p><strong>Strong recommend for all-day breakfast.</strong> Perfect after the markets or a morning on the beach. Casual, good coffee, reliable from early to late.</p>
+
+<div class="photo-block">
+  <img src="stmarys.jpg" alt="St Mary's by the Sea" style="max-width: 360px;">
+  <p class="caption">St Mary’s by the Sea · Photo: Dingo Dave (today)</p>
+</div>
+
+<p><strong>Four Mile Beach</strong> — Wide golden sand. Swim only in the patrolled northern end (stinger net Nov–May).</p>
+<p><strong>St Mary’s by the Sea</strong> — Right by the markets. Small white church with palms.</p>
+<p><strong>Flagstaff Hill</strong> — Short coastal walk with the classic view over the beach and ranges.</p>
+
+<div class="photo-block">
+  <img src="fourmile2.jpg" alt="Four Mile Beach">
+  <p class="caption">Four Mile Beach · Photo: Expedia</p>
+</div>
+
+<h2>Day Trips</h2>
+<p><strong>Mossman Gorge</strong> (20 min) — Southern Daintree. Shuttle, short walks, clear river. Dreamtime Walk is excellent.</p>
+<p><strong>Daintree & Cape Tribulation</strong> — Ferry across, rainforest meets reef. Full day, memorable.</p>
+<p><strong>The Reef</strong> — Daily boats from the marina. Water clarity made the early start worth it.</p>
+
+<h2>Practical Notes</h2>
+<p>Crocs are real — we saw them at Mowbray. Stay clear of river mouths. Stingers Nov–May: stay in the nets. Highway is easy sealed road; watch wildlife at dawn and dusk.</p>
+<p><strong>Would we go back?</strong> Yes. Properly tropical without feeling overdone. Easy base for reef and rainforest.</p>
+
+<div class="buttons">
+  <a class="btn" href="https://www.australianoffroadacademy.com.au/" target="_blank">AORA Website</a>
+  <a class="btn" href="https://www.australianoffroadacademy.com.au/about-dingo-dave" target="_blank">About Dingo Dave</a>
+  <a class="btn" href="https://www.australianoffroadacademy.com.au/dingos-diary" target="_blank">Dingo’s Diary</a>
+</div>
+
+<p class="footer-note">Real offroad training by real offroaders</p>
+
+</body>
+</html>
