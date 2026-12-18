@@ -1,0 +1,44 @@
+name: port-douglas-import
+on:
+  push:
+    branches: [port-douglas-b64]
+    paths: ['pd-b64/_go']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: port-douglas-b64
+          path: src
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          path: main
+      - name: Decode Port Douglas images and commit to main
+        run: |
+          set -e
+          mkdir -p main/port-douglas
+          cd src/pd-b64
+          for p in *.b64.part00; do
+            n="${p%.b64.part00}"
+            case "$n" in
+              aora-logo.png|Dingo_Dave_Logo_Transparent.png) out="../../main/$n" ;;
+              *) out="../../main/port-douglas/$n" ;;
+            esac
+            cat "$n".b64.part* | base64 -d > "$out"
+          done
+          cd ../..
+          while read -r dest sha; do
+            [ -z "$dest" ] && continue
+            echo "$sha  main/$dest" | sha256sum -c -
+          done < src/pd-b64/manifest.txt
+          ls -la main main/port-douglas
+          cd main
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add aora-logo.png Dingo_Dave_Logo_Transparent.png port-douglas
+          git commit -m "Port Douglas fact sheet: restore original photos and AORA / Dingo Dave logos"
+          git push origin main
